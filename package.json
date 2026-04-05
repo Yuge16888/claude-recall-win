@@ -1,0 +1,26 @@
+{
+  "name": "claude-recall-win",
+  "version": "1.0.0",
+  "description": "Search and resume Claude Code sessions (Windows fixed version)",
+  "main": "bin/claude-recall.js",
+  "bin": {
+    "claude-recall-win": "bin/claude-recall.js"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node bin/claude-recall.js --help"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "session",
+    "resume",
+    "windows"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
